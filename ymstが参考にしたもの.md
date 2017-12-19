@@ -13,6 +13,9 @@ http://programming.kazuteru.info/ios/443/
 iOS 画面を(portrait)縦固定にしても、window が横画面サイズになる。 | 4★star
 https://blog.4star.link/?p=1836
 
+【Xcode】アプリの画面を縦固定や横固定に設定する方法（ユニバーサルアプリの注意点）
+https://youtachannel.com/xcode-device-orientation/
+
 Swiftのfuncの引数に出てくるアンダースコアやシャープの意味について調べた - Shoken Startup Blog
 http://shoken.hatenablog.com/entry/2014/06/18/151548
 
@@ -45,3 +48,12 @@ https://qiita.com/eKushida/items/541a65800efe1ffc523f
 
 【swift】日付時間処理 - unokun’s blog
 http://unokun.hatenablog.jp/entry/2016/03/27/190043
+
+【Swift】時計アプリをscheduledTimerで作ってみる - クリアメモリ
+http://www.clrmemory.com/swift/cocoa-clock-app/
+
+iOSアプリで図形を描画するにはUIBezierPathを使う
+https://i-app-tec.com/ios/uibezierpath.html
+
+iOS 9 以降でステータスバーを非表示にする方法 | Sky Grid
+http://skygrid.co.jp/jojakudoctor/statusbar-hidden/
