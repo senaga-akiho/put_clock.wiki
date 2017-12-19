@@ -57,3 +57,9 @@ https://i-app-tec.com/ios/uibezierpath.html
 
 iOS 9 以降でステータスバーを非表示にする方法 | Sky Grid
 http://skygrid.co.jp/jojakudoctor/statusbar-hidden/
+
+iPhoneアプリ申請やAppleの審査に関するメモ - Qiita
+https://qiita.com/koogawa/items/5e2ff5a0312cb1f657f8
+
+アプリケーションを配布するためのXcodeプロジェクトの設定
+https://developer.apple.com/jp/documentation/IDEs/Conceptual/AppDistributionGuide/ConfiguringYourApp/ConfiguringYourApp.html#//apple_ref/doc/uid/TP40012582-CH28-SW1
